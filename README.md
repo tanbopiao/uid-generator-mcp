@@ -1,3 +1,4 @@
+<!-- mcp-name: io.github.tanbopiao/uid-generator-mcp -->
 # uid-generator-mcp
 
 Standalone MCP server that issues globally unique 64-bit IDs (snowflake

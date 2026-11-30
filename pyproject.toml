@@ -9,7 +9,7 @@ description = "Standalone snowflake unique-ID issuing MCP server (pure Python, n
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "Apache-2.0" }
-dependencies = ["mcp>=1.0"]
+dependencies = ["mcp>=1.0,<2"]
 
 [tool.setuptools.packages.find]
 include = ["uid_mcp*"]

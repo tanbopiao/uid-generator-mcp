@@ -2,10 +2,20 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.tanbopiao/uid-generator-mcp",
   "title": "UID Generator",
-  "description": "Standalone snowflake unique-ID issuing MCP server with clock-rollback refusal and worker lease allocation.",
+  "description": "Snowflake unique-ID issuing MCP server: rollback refusal, worker lease, pure Python.",
   "repository": {
     "url": "https://github.com/tanbopiao/uid-generator-mcp",
     "source": "github"
   },
-  "version": "0.1.0"
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "uid-generator-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
 }
