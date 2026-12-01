@@ -1,6 +1,8 @@
 <!-- mcp-name: io.github.tanbopiao/uid-generator-mcp -->
 # uid-generator-mcp
 
+[![MCP server](https://glama.ai/mcp/servers/tanbopiao/uid-generator-mcp/badges/score.svg)](https://glama.ai/mcp/servers/tanbopiao/uid-generator-mcp)
+
 Standalone MCP server that issues globally unique 64-bit IDs (snowflake
 layout). Inspired by [baidu/uid-generator](https://github.com/baidu/uid-generator)
 (Apache-2.0), preserved and re-implemented in pure Python — no JVM needed.
