@@ -68,5 +68,5 @@ Sibling works: [tanze](https://github.com/tanbopiao/tanze) (deep research) · [p
   🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">More works · Portal navigation</a>
 </p>
 
-<p align="center"><sub>Portal links auto-appended · append-only · Powered by YUANSHU</sub></p>
+<p align="center"><sub>Portal links auto-appended · append-only · Powered by 火斗云智AIOS</sub></p>
 <!-- PORTAL:END -->
